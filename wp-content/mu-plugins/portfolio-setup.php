@@ -23,11 +23,11 @@ add_action(
 add_action(
 	'init',
 	function () {
-		if ( get_option( 'pd_site_seeded_v2' ) ) {
+		if ( get_option( 'pd_site_seeded_v3' ) ) {
 			return;
 		}
 
-		$theme = 'portfolio-dark';
+		$theme = 'devflow-portfolio';
 		update_option( 'template', $theme );
 		update_option( 'stylesheet', $theme );
 
@@ -148,7 +148,7 @@ add_action(
 			);
 		}
 
-		update_option( 'pd_site_seeded_v2', 1 );
+		update_option( 'pd_site_seeded_v3', 1 );
 		flush_rewrite_rules( false );
 	},
 	20
