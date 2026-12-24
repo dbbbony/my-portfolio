@@ -16,7 +16,7 @@ COPY apache/portfolio.conf /etc/apache2/conf-enabled/portfolio.conf
 COPY wp-content/themes/portfolio-dark /usr/src/wordpress/wp-content/themes/portfolio-dark
 COPY wp-content/mu-plugins /usr/src/wordpress/wp-content/mu-plugins
 COPY devflow-overrides/patterns/ /usr/src/wordpress/wp-content/themes/devflow-portfolio/patterns/
-COPY devflow-overrides/assets/debashish.png /usr/src/wordpress/wp-content/themes/devflow-portfolio/assets/images/debashish.png
+COPY devflow-overrides/assets/debashish.jpg /usr/src/wordpress/wp-content/themes/devflow-portfolio/assets/images/debashish.jpg
 COPY render-entrypoint.sh /usr/local/bin/render-entrypoint.sh
 COPY wp-install.php /usr/local/bin/wp-install.php
 

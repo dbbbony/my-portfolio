@@ -88,7 +88,7 @@
 			<!-- wp:group {"metadata":{"name":"<?php esc_attr_e( 'Portrait', 'devflow-portfolio' ); ?>"},"className":"devflow-portfolio-hero-portrait","layout":{"type":"default"}} -->
 			<div class="wp-block-group devflow-portfolio-hero-portrait">
 				<!-- wp:image {"aspectRatio":"4/5","scale":"cover","sizeSlug":"full","linkDestination":"none","className":"devflow-portfolio-hero-photo"} -->
-				<figure class="wp-block-image size-full devflow-portfolio-hero-photo"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/debashish.png' ) ); ?>" alt="<?php esc_attr_e( 'Debashish Debnath - Supply Chain & Logistics Strategist', 'devflow-portfolio' ); ?>" style="aspect-ratio:4/5;object-fit:contain"/></figure>
+				<figure class="wp-block-image size-full devflow-portfolio-hero-photo"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/debashish.jpg' ) ); ?>" alt="<?php esc_attr_e( 'Debashish Debnath - Supply Chain & Logistics Strategist', 'devflow-portfolio' ); ?>" style="aspect-ratio:4/5;object-fit:cover"/></figure>
 				<!-- /wp:image -->
 
 				<!-- wp:group {"className":"devflow-portfolio-hero-card devflow-portfolio-hero-card-name","style":{"spacing":{"blockGap":"0.125rem"}},"layout":{"type":"flex","orientation":"vertical"}} -->

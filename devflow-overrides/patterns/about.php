@@ -18,7 +18,7 @@
 		<!-- wp:column {"width":"40%"} -->
 		<div class="wp-block-column" style="flex-basis:40%">
 			<!-- wp:image {"aspectRatio":"4/5","scale":"cover","sizeSlug":"full","linkDestination":"none","className":"devflow-portfolio-about-photo","style":{"spacing":{"margin":{"bottom":"var:preset|spacing|50"}}}} -->
-			<figure class="wp-block-image size-full devflow-portfolio-about-photo" style="margin-bottom:var(--wp--preset--spacing--50)"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/debashish.png' ) ); ?>" alt="<?php esc_attr_e( 'Debashish Debnath - Supply Chain & Logistics Strategist', 'devflow-portfolio' ); ?>" style="aspect-ratio:4/5;object-fit:contain"/></figure>
+			<figure class="wp-block-image size-full devflow-portfolio-about-photo" style="margin-bottom:var(--wp--preset--spacing--50)"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/debashish.jpg' ) ); ?>" alt="<?php esc_attr_e( 'Debashish Debnath - Supply Chain & Logistics Strategist', 'devflow-portfolio' ); ?>" style="aspect-ratio:4/5;object-fit:cover"/></figure>
 			<!-- /wp:image -->
 
 			<!-- wp:paragraph {"style":{"typography":{"fontWeight":"700","letterSpacing":"0.12em","textTransform":"uppercase"}},"textColor":"accent","fontSize":"x-small"} -->
