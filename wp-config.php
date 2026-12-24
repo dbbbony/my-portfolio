@@ -28,9 +28,8 @@ define( 'NONCE_SALT',       'pd-8d4b0a1f5c7e3d9b2a6f8c4e0d1b7a3f9f3a1c7e2b6d4a8f
 
 $table_prefix = 'wp_';
 
-define( 'WP_DEBUG', true );
-define( 'WP_DEBUG_DISPLAY', true );
-@ini_set( 'display_errors', 1 );
+define( 'WP_DEBUG', false );
+define( 'WP_DEBUG_DISPLAY', false );
 define( 'DISALLOW_FILE_EDIT', true );
 define( 'AUTOMATIC_UPDATER_DISABLED', false );
 

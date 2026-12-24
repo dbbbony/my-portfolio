@@ -14,6 +14,4 @@ php /usr/local/bin/wp-install.php || true
 
 chown -R www-data:www-data /var/www/html/wp-content
 
-runuser -u www-data -- php /usr/local/bin/wp-check.php 2>&1 || true
-
 exec apache2-foreground
