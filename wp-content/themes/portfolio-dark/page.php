@@ -11,15 +11,18 @@ while ( have_posts() ) :
 	the_post();
 	?>
 
-	<main class="page-wrap">
-		<div class="container">
-			<header class="page-header">
-				<span class="eyebrow"><?php esc_html_e( 'About', 'portfolio-dark' ); ?></span>
+	<main>
+		<header class="page-hero">
+			<div class="container">
 				<h1><?php the_title(); ?></h1>
-			</header>
+			</div>
+		</header>
 
-			<div class="entry-content">
-				<?php the_content(); ?>
+		<div class="page-body">
+			<div class="container">
+				<div class="post-single entry-content">
+					<?php the_content(); ?>
+				</div>
 			</div>
 		</div>
 	</main>

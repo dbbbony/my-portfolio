@@ -4,6 +4,8 @@
  *
  * @package Portfolio_Dark
  */
+
+$base = is_front_page() ? '' : home_url( '/' );
 ?>
 <!doctype html>
 <html <?php language_attributes(); ?>>
@@ -15,28 +17,30 @@
 <body <?php body_class(); ?>>
 <?php wp_body_open(); ?>
 
-<header class="site-header">
-	<div class="container header-inner">
-		<a class="site-logo" href="<?php echo esc_url( home_url( '/' ) ); ?>">
-			<span class="logo-mark"><?php echo esc_html( strtoupper( substr( get_bloginfo( 'name' ), 0, 1 ) ) ); ?></span>
-			<span><?php bloginfo( 'name' ); ?></span>
-		</a>
+<nav class="nav">
+	<div class="nav-inner">
+		<a class="nav-brand" href="<?php echo esc_url( home_url( '/' ) ); ?>"><?php bloginfo( 'name' ); ?></a>
 
-		<nav class="main-nav" id="site-nav" aria-label="<?php esc_attr_e( 'Primary navigation', 'portfolio-dark' ); ?>">
-			<?php
-			wp_nav_menu(
-				array(
-					'theme_location' => 'primary',
-					'container'      => false,
-					'depth'          => 1,
-					'fallback_cb'    => false,
-				)
-			);
-			?>
-		</nav>
+		<div class="nav-links">
+			<a href="<?php echo esc_url( $base . '#about' ); ?>">About</a>
+			<a href="<?php echo esc_url( $base . '#experience' ); ?>">Experience</a>
+			<a href="<?php echo esc_url( $base . '#skills' ); ?>">Skills</a>
+			<a href="<?php echo esc_url( $base . '#articles' ); ?>">Insights</a>
+			<a href="<?php echo esc_url( $base . '#videos' ); ?>">Videos</a>
+			<a href="<?php echo esc_url( $base . '#contact' ); ?>">Contact</a>
+		</div>
 
-		<button class="nav-toggle" id="nav-toggle" aria-label="<?php esc_attr_e( 'Toggle menu', 'portfolio-dark' ); ?>" aria-expanded="false">
-			<span aria-hidden="true">&#9776;</span>
+		<button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+			<?php echo debnath_icon( 'menu' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
 		</button>
 	</div>
-</header>
+
+	<div class="nav-mobile" id="nav-mobile">
+		<a href="<?php echo esc_url( $base . '#about' ); ?>">About</a>
+		<a href="<?php echo esc_url( $base . '#experience' ); ?>">Experience</a>
+		<a href="<?php echo esc_url( $base . '#skills' ); ?>">Skills</a>
+		<a href="<?php echo esc_url( $base . '#articles' ); ?>">Insights</a>
+		<a href="<?php echo esc_url( $base . '#videos' ); ?>">Videos</a>
+		<a href="<?php echo esc_url( $base . '#contact' ); ?>">Contact</a>
+	</div>
+</nav>
