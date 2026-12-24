@@ -1,0 +1,4 @@
+.
+.playwright-mcp
+*.log
+_deploy_wp.py
