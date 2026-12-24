@@ -5,6 +5,12 @@ PORT="${PORT:-80}"
 sed -i "s/^Listen 80$/Listen ${PORT}/" /etc/apache2/ports.conf
 sed -i "s/:80>/:${PORT}>/" /etc/apache2/sites-available/000-default.conf
 
+if [ ! -e /var/www/html/index.php ]; then
+	echo "Copying WordPress core to /var/www/html ..."
+	cp -a /usr/src/wordpress/. /var/www/html/
+	chown -R www-data:www-data /var/www/html/wp-content
+fi
+
 php /usr/local/bin/wp-install.php || true
 
 exec apache2-foreground
