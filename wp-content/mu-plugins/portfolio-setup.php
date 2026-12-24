@@ -9,11 +9,16 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-/** Install WordPress automatically on first boot so no manual setup is needed. */
-if ( ! is_blog_installed() ) {
-	require_once ABSPATH . 'wp-admin/includes/upgrade.php';
-	wp_install( 'My Portfolio', 'admin', 'admin@example.com', true, '', 'Portfolio-Admin-2026!' );
-}
+add_action(
+	'init',
+	function () {
+		if ( ! is_blog_installed() ) {
+			require_once ABSPATH . 'wp-admin/includes/upgrade.php';
+			wp_install( 'My Portfolio', 'admin', 'admin@example.com', true, '', 'Portfolio-Admin-2026!' );
+		}
+	},
+	1
+);
 
 add_action(
 	'init',
