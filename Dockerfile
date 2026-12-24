@@ -14,6 +14,7 @@ COPY wp-content/themes/portfolio-dark /usr/src/wordpress/wp-content/themes/portf
 COPY wp-content/mu-plugins /usr/src/wordpress/wp-content/mu-plugins
 COPY render-entrypoint.sh /usr/local/bin/render-entrypoint.sh
 COPY wp-install.php /usr/local/bin/wp-install.php
+COPY wp-check.php /usr/local/bin/wp-check.php
 
 RUN sed -i 's/\r$//' /usr/local/bin/render-entrypoint.sh \
     && chmod +x /usr/local/bin/render-entrypoint.sh \
