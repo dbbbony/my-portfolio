@@ -1,9 +1,9 @@
-# Debashish Debnath — Portfolio (WordPress, Docker, free Render deploy)
+# DevFlow Portfolio — WordPress (Docker, free Render deploy)
 
 Personal portfolio and insights blog for Debashish Debnath — Supply Chain &
-Logistics Strategist. Custom WordPress theme (`wp-content/themes/portfolio-dark`)
-styled after https://debashishdebnath.vercel.app/ with auto-seeded content and
-a SQLite database so it runs as a single free container.
+Logistics Strategist, using the **DevFlow Portfolio** theme
+(`wp-content/themes/portfolio-dark`) with auto-seeded content and a SQLite
+database so it runs as a single free container.
 
 ## Deploy on Render (free)
 
